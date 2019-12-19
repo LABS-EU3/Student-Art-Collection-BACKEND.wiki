@@ -1,9 +1,9 @@
 **Student-Art-Collection**
 
-* [Home](https://github.com/labseu2-anonymous-team-feedback/Backend/wiki)
-* [Technologies](https://github.com/labseu2-anonymous-team-feedback/Backend/wiki/Technologies-Used)
-* [Dependencies](https://github.com/labseu2-anonymous-team-feedback/Backend/wiki/Dependencies)
+* [Home](https://github.com/LABS-EU3/Student-Art-Collection-BACKEND/wiki)
+* [Technologies](https://github.com/LABS-EU3/Student-Art-Collection-BACKEND/wiki/Technologies-Used)
+* [Dependencies](https://github.com/LABS-EU3/Student-Art-Collection-BACKEND/wiki/Dependencies)
 
 **Getting Started**
 
-* [Installation and Start](https://github.com/labseu2-anonymous-team-feedback/Backend/wiki/Getting-Started)
+* [Installation and Start](https://github.com/LABS-EU3/Student-Art-Collection-BACKEND/wiki/Getting-Started)
