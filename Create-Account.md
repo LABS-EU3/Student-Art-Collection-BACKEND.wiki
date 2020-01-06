@@ -1,0 +1,1 @@
+For creating new profile/user we will send POST request to this endpoint:  ```http://localhost:9000/signup```
