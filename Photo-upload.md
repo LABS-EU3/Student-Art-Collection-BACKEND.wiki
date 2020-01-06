@@ -5,7 +5,7 @@ Tested in Postman
 Important notes: In Postman add to headers following fields: Content-Type with the value application/json,
 Authorization with the value of the token you receive after login.
 
-Furthermore, click on checkbox form-data in Postman interface. Write in the body image, choose the file option from the dropdown. and the value is the actual photo you want to upload
+Furthermore, click on checkbox form-data in Postman interface. Write in the body image, choose the file option from the dropdown and the value is the actual photo you want to upload
 
 Example of a successful response:
 ```
