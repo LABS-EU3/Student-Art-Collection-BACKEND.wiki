@@ -1,4 +1,4 @@
-# For creating new account/user we will send POST request to this endpoint:  ```http://localhost:9000/signup```
+** For creating new account/user we will send POST request to this endpoint:  ```http://localhost:9000/signup```**
 
 ### POSTMAN used for the demonstration
 ### Important note: In Postman add to headers Content-Type with the value application/json
