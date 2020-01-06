@@ -1,3 +1,5 @@
+POST request at ```http://localhost:9000/login```
+
 After we created a new account and have confirmed the email, now we can login:
  
 example
