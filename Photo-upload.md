@@ -1,6 +1,7 @@
 POST request at ```http://localhost:9000/upload/:id```
 
 Tested in Postman
+
 Important notes: In Postman add to headers following fields: Content-Type with the value application/json,
 Authorization with the value of the token you receive after login.
 
