@@ -1,4 +1,4 @@
-After we created new account and have confirmed the email we can now login:
+After we created a new account and have confirmed the email now we can login:
  
 example
 
