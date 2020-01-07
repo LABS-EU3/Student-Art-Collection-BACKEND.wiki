@@ -19,9 +19,16 @@ Go back to your email inbox and click the link reset password that will lead you
 
 Copy the token from the URL and paste it to this endpoint, after newpassword : ```http://localhost:9000/newpassword```
 
-Send as PATCH request, an example of a request:  ```http://localhost:9000/newpasswordtoken=05267530aec1d0c4dedfce5c973008e12c8eecd1```
+Send as PATCH request, an example: ```http://localhost:9000/newpasswordtoken=05267530aec1d0c4dedfce5c973008e12c8eecd1```
 
-After sending the request you should get a response like the following:
+Example of request:
+```
+{
+"password": "password"
+}
+```
+
+Response:
 
 ```"Password reset was succesful"```
 
