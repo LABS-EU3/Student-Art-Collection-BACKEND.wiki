@@ -1,6 +1,7 @@
 For getting an individual user by Id, send GET request at ```http://localhost:9000/profile/:id```
 
 Tested in Postman
+
 Important note: token is required in authorization headers
 
 Example of response:
