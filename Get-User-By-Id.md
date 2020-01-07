@@ -1,9 +1,9 @@
-For getting an individual user by ID, we are going to send GET request at ```http://localhost:9000/profile/:id```
+For getting an individual user by Id, send GET request at ```http://localhost:9000/profile/:id```
 
 Tested in Postman
 Important note: token is required in authorization headers
 
-After sent GET request, we get a response like this:
+Example of response:
 
 ```
 {
