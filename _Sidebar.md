@@ -9,7 +9,7 @@
 * [Installation and Start](https://github.com/LABS-EU3/Student-Art-Collection-BACKEND/wiki/Getting-Started)
 * [Creating Account](https://github.com/LABS-EU3/Student-Art-Collection-BACKEND/wiki/Create-Account)
 * [Log in](https://github.com/LABS-EU3/Student-Art-Collection-BACKEND/wiki/Log-in)
-* [Get One User](https://github.com/LABS-EU3/Student-Art-Collection-BACKEND/wiki/Get-One-User)
+* [Get User By ID](https://github.com/LABS-EU3/Student-Art-Collection-BACKEND/wiki/Get-User-By-Id)
 * [Upload photo](https://github.com/LABS-EU3/Student-Art-Collection-BACKEND/wiki/Photo-upload)
 * [Reset Password](https://github.com/LABS-EU3/Student-Art-Collection-BACKEND/wiki/Reset-Password)
 * [Update Profile](https://github.com/LABS-EU3/Student-Art-Collection-BACKEND/wiki/Update-Profile)
