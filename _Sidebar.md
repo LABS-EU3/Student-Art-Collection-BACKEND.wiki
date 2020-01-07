@@ -11,3 +11,4 @@
 * [Log in](https://github.com/LABS-EU3/Student-Art-Collection-BACKEND/wiki/Log-in)
 * [Upload photo](https://github.com/LABS-EU3/Student-Art-Collection-BACKEND/wiki/Photo-upload)
 * [Reset Password](https://github.com/LABS-EU3/Student-Art-Collection-BACKEND/wiki/Reset-Password)
+* [Update Profile](https://github.com/LABS-EU3/Student-Art-Collection-BACKEND/wiki/Update-Profile)
