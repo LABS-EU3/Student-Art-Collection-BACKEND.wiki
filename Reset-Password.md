@@ -15,7 +15,7 @@ Response:
 "Email sent to pdamda@gmail.com"
 ```
 
-Go back to your email inbox and click the link reset password which will lead you artfunder website URL
+Go back to your email inbox and click the link reset password that will lead you to artfunder website URL
 Copy the token from the URL and paste it to this endpoint, after newpassword : ```http://localhost:9000/newpassword```
 Send as PATCH request, an example of a request:  ```http://localhost:9000/newpasswordtoken=05267530aec1d0c4dedfce5c973008e12c8eecd1```
 
