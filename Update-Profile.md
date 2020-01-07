@@ -1,6 +1,7 @@
-For updating profile/account, send PATCH request at  ``http://localhost:9000/updateProfile/:id```
+For updating profile/account, send PATCH request at  ```http://localhost:9000/updateProfile/:id```
 
 Tested in Postman
+Important note: token is required is Authorization header
 
 Example of request where we change the password of the user:
 
