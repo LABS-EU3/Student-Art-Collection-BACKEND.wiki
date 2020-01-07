@@ -24,7 +24,7 @@ Send as PATCH request, an example: ```http://localhost:9000/newpasswordtoken=052
 Example of request:
 ```
 {
-"password": "password"
+"password": "password100"
 }
 ```
 
