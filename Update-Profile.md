@@ -2,7 +2,7 @@ For updating profile/account, send PATCH request at  ``http://localhost:9000/upd
 
 Tested in Postman
 
-Example of request where we change the password of the user:
+Example of request where we change the password of the user(other fields can be also changed also):
 
 ```
 {	
